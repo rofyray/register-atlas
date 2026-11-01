@@ -37,8 +37,8 @@ export default function SiteHeader({ electionDate, checkedAt }: { electionDate: 
             <Link href={editionHref("2026")} aria-current={!is2024}>{NAV.editions["2026"]}</Link>
             <Link href={editionHref("2024")} aria-current={is2024}>{NAV.editions["2024"]}</Link>
           </nav>
-          <p className="clock" style={{ margin: 0 }}>
-            {is2024 ? CLOCK.archive : <>{clock ?? " "}<br /><b>{CLOCK.checked(dateLong(checkedAt))}</b></>}
+          <p className="clock">
+            {is2024 ? <span>{CLOCK.archive}</span> : <><span>{clock ?? "\u00a0"}</span><b>{CLOCK.checked(dateLong(checkedAt))}</b></>}
           </p>
         </div>
         <nav className="nav" aria-label="Views">
