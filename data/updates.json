@@ -8,5 +8,218 @@
     "date": "2026-11-01",
     "kind": "edition",
     "text": "County figures added up for Alabama (67 counties), Colorado (64) and Pennsylvania (67). All three sums match the statewide totals. The 2024 archive is now summed from 6,456 local jurisdictions. Wisconsin restored to the map."
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "changed",
+    "code": "FL",
+    "metric": "active",
+    "from": 13672122,
+    "to": 13704495,
+    "text": "Florida updated to the 2026 General Election book closing report, which counts active voters as of October 5, 2026.",
+    "source": "https://dos.fl.gov/media/711453/1-party-by-county.xlsx"
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "added",
+    "code": "AK",
+    "metric": "total",
+    "from": null,
+    "to": 604771,
+    "text": "Alaska added from the Division of Elections party and precinct report dated October 3, 2026.",
+    "source": "https://www.elections.alaska.gov/statistics/2026/OCT/VOTERS%20BY%20PARTY%20AND%20PRECINCT.htm"
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "added",
+    "code": "AR",
+    "metric": "total",
+    "from": null,
+    "to": 1831054,
+    "text": "Arkansas added from the Secretary of State count of eligible registrants processed July 17, 2026.",
+    "source": "http://www.sos.arkansas.gov/uploads/elections/VR_7-17-26.pdf"
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "added",
+    "code": "CT",
+    "metric": "total",
+    "from": null,
+    "to": 2489950,
+    "text": "Connecticut added from the Secretary of the State registration and enrollment statistics as of October 19, 2026.",
+    "source": "https://portal.ct.gov/-/media/sots/electionservices/2026/stats-and-data/nov26re.pdf"
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "added",
+    "code": "DE",
+    "metric": "total",
+    "from": null,
+    "to": 808344,
+    "text": "Delaware added from the Department of Elections registration totals for October 2026, updated October 1.",
+    "source": "https://elections.delaware.gov/voter/registrationtotals/pdfs/vrt_SD20261001.html"
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "added",
+    "code": "DC",
+    "metric": "total",
+    "from": null,
+    "to": 453471,
+    "text": "District of Columbia added from the Board of Elections registration statistics as of September 30, 2026.",
+    "source": "https://www.dcboe.org/getContentAsset/a743f9d8-0f69-4f70-bb69-489990d81cce/5ebbd046-860b-4ee1-81c8-43d0e3bc446e/Data-Statistics-Report-9_2026.pdf?language=en"
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "added",
+    "code": "ID",
+    "metric": "total",
+    "from": null,
+    "to": 1038941,
+    "text": "Idaho added from the Secretary of State county registration totals for October 2026.",
+    "source": "https://archive.voteidaho.gov/data/voter-registrations/202610_CountyTotals.csv"
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "added",
+    "code": "KS",
+    "metric": "total",
+    "from": null,
+    "to": 2027520,
+    "text": "Kansas added from the Secretary of State active and inactive voter counts as of October 1, 2026.",
+    "source": "https://www.sos.ks.gov/elections/vr-statistics/2026/Inactive-Voters/2026-10-01-Percentage-of-Inactive-Voters-by-County.xlsx"
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "added",
+    "code": "LA",
+    "metric": "total",
+    "from": null,
+    "to": 2984520,
+    "text": "Louisiana added from the Secretary of State statewide registration statistics through November 1, 2026.",
+    "source": "https://electionstatistics.sos.la.gov/Data/Registration_Statistics/statewide/2026_1101_sta_comb.pdf"
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "added",
+    "code": "NE",
+    "metric": "total",
+    "from": null,
+    "to": 1260889,
+    "text": "Nebraska added from the Secretary of State count of eligible voters processed October 1, 2026.",
+    "source": "https://sos.nebraska.gov/sites/default/files/doc/elections/vrstats/2026VR/Statewide-October-2026.pdf"
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "added",
+    "code": "OK",
+    "metric": "total",
+    "from": null,
+    "to": 2446625,
+    "text": "Oklahoma added from the State Election Board month end report for September 30, 2026.",
+    "source": "https://oklahoma.gov/content/dam/ok/en/elections/voter-registration-statistics/2026-vr-statistics/2026-09-30_vrlist-maintenance.pdf"
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "added",
+    "code": "SD",
+    "metric": "total",
+    "from": null,
+    "to": 682556,
+    "text": "South Dakota added from the Secretary of State report by county dated October 2, 2026. The total is active plus inactive.",
+    "source": "https://sdsos.gov/elections-voting/upcoming-elections/voter-registration-totals/2026%20Voter%20Registration/StatewideVotersByCounty_10.2.2026.pdf"
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "added",
+    "code": "WV",
+    "metric": "total",
+    "from": null,
+    "to": 1210297,
+    "text": "West Virginia added from the Secretary of State count of voters registered by the October 13, 2026 deadline.",
+    "source": "https://sos.wv.gov/media/804/download?inline="
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "held",
+    "code": "MD",
+    "text": "Maryland has a new election-specific report, but it uses a different measure from the monthly report and is not linked from the statistics page. Held for review."
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "held",
+    "code": "MA",
+    "text": "Massachusetts has a November 2026 registration workbook with no printed date. Held for review."
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "held",
+    "code": "GA",
+    "text": "Georgia shows live dashboard figures, but the date label and the hosting need review. Held for review."
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "held",
+    "code": "MI",
+    "text": "Michigan figures differ between two official pages with different dates. Held for review."
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "held",
+    "code": "WA",
+    "text": "Washington publishes a total and an inactive count in a workbook with no printed date. Held for review."
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "held",
+    "code": "HI",
+    "text": "Hawaii has a 2026 registration figure only in its primary election results. Held for review."
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "held",
+    "code": "IL",
+    "text": "Illinois publishes counts that its own board labels unofficial. Held for review."
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "held",
+    "code": "IN",
+    "text": "Indiana has a 2026 primary registration figure with no printed snapshot date. Held for review."
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "held",
+    "code": "ME",
+    "text": "Maine posts March 2026 active and inactive files with no labeled statewide line. Held for review."
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "held",
+    "code": "NM",
+    "text": "New Mexico has an October 30 report served from a host outside the state domain. Held for review."
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "held",
+    "code": "SC",
+    "text": "South Carolina has an October report with no printed date that differs from its live counter. Held for review."
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "held",
+    "code": "VT",
+    "text": "Vermont posts an October figure with no exact date and a mixed definition. Held for review."
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "held",
+    "code": "RI",
+    "text": "Rhode Island shows October figures on a dashboard whose total includes pending records. Held for review."
+  },
+  {
+    "date": "2026-11-01",
+    "kind": "checked",
+    "text": "Checked 49 states and D.C. 1 changed, 12 newly confirmed, 13 held for review."
   }
 ]
