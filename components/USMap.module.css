@@ -1,0 +1,14 @@
+.wrap { position: relative; }
+.map { width: 100%; height: auto; display: block; overflow: visible; }
+.state { stroke: var(--night); stroke-width: 1; stroke-linejoin: round; cursor: pointer; transition: fill .45s ease, opacity .45s ease; }
+.state:hover { stroke: var(--ink); stroke-width: 1.4; }
+.state[data-selected] { stroke: var(--focus); stroke-width: 2.6; }
+.state:focus-visible { outline: none; stroke: var(--focus); stroke-width: 3; }
+.small { cursor: pointer; }
+.small rect { stroke: var(--dark-edge); stroke-width: 1; transition: fill .45s ease, opacity .45s ease; }
+.small text { font-family: var(--f-mono); font-size: 11px; fill: var(--ink); pointer-events: none; paint-order: stroke; stroke: rgba(11, 17, 27, .55); stroke-width: 2.5px; }
+.small[data-selected] rect, .small:focus-visible rect { stroke: var(--focus); stroke-width: 2; }
+.small:focus-visible { outline: none; }
+.tip { position: absolute; transform: translate(12px, -130%); background: var(--panel-2); border: 1px solid var(--line); border-radius: 3px; padding: 4px 8px; font-family: var(--f-mono); font-size: 12px; white-space: nowrap; pointer-events: none; z-index: 5; color: var(--dim); }
+.tip b { color: var(--ink); font-weight: 500; margin-right: 4px; }
+.small text[data-light] { fill: var(--night); stroke: none; font-weight: 600; }

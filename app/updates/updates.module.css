@@ -1,0 +1,9 @@
+.log { list-style: none; padding: 0; margin: 28px 0 0; max-width: 820px; border-left: 1px solid var(--line); }
+.item { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 4px 20px; padding: 0 0 22px 20px; position: relative; }
+.item::before { content: ""; position: absolute; left: -5px; top: 4px; width: 9px; height: 9px; border-radius: 50%; background: var(--amber); }
+.item[data-kind="checked"]::before { background: var(--night); border: 1px solid var(--faint); }
+.item[data-kind="held"]::before { background: var(--warn); }
+@media (max-width: 600px) { .item { grid-template-columns: 1fr; } }
+.kind { margin: 0; font-family: var(--f-ui); font-weight: 600; font-size: 17px; }
+.change { margin: 2px 0 0; color: var(--amber); }
+.text { margin: 4px 0 0; color: var(--dim); }
