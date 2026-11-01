@@ -275,7 +275,7 @@ export const METHOD = {
       id: "no-national",
       h: "Why 2026 has no national total",
       p: [
-        "The 2026 counts come from separate state reports dated from February 20 to October 31, and many states have no confirmed figure yet. Adding them up would mix dates and definitions and leave out tens of millions of voters.",
+        "The 2026 counts come from separate state reports with different dates, and many states have no confirmed figure yet. Adding them up would mix dates and definitions and leave out tens of millions of voters.",
         "The 2024 archive comes from one survey with one reference date, so it does show a national total.",
       ],
     },
