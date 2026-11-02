@@ -14,7 +14,7 @@
 .legend { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 0; margin: 6px 0 0; font-family: var(--f-mono); font-size: 11.5px; color: var(--dim); }
 .legend i { display: inline-block; width: 13px; height: 9px; margin-right: 6px; vertical-align: 0; }
 
-.readout { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 18px; display: grid; gap: 14px; position: sticky; top: 132px; min-width: 0; }
+.readout { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 18px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; position: sticky; top: 132px; min-width: 0; }
 @media (max-width: 920px) { .readout { position: static; } }
 .id { display: flex; gap: 12px; align-items: center; }
 .id h2 { margin: 0 0 3px; font-size: 26px; line-height: 1; }
@@ -63,3 +63,8 @@
   .scrubLabel { font-size: 11.5px; }
   .months span:nth-child(even) { display: none; }
 }
+/* Nigeria: states have no flags, so the code stands in. */
+.chipCode { padding: 4px 9px; }
+.idCode { flex: none; display: grid; place-items: center; width: 54px; height: 36px; border: 1px solid var(--dark-edge); border-radius: 3px; font-family: var(--f-mono); font-weight: 600; font-size: 15px; letter-spacing: .06em; }
+.scrubStatic { margin: 0; font-family: var(--f-mono); font-size: 12.5px; color: var(--ink); }
+.scrubStatic span { color: var(--amber); }

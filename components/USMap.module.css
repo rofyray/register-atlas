@@ -12,3 +12,5 @@
 .tip { position: absolute; transform: translate(12px, -130%); background: var(--panel-2); border: 1px solid var(--line); border-radius: 3px; padding: 4px 8px; font-family: var(--f-mono); font-size: 12px; white-space: nowrap; pointer-events: none; z-index: 5; color: var(--dim); }
 .tip b { color: var(--ink); font-weight: 500; margin-right: 4px; }
 .small text[data-light] { fill: var(--night); stroke: none; font-weight: 600; }
+.label { font-family: var(--f-mono); font-size: 13px; fill: var(--ink); pointer-events: none; paint-order: stroke; stroke: rgba(11, 17, 27, .6); stroke-width: 2.5px; }
+.label[data-light] { fill: var(--night); stroke: none; font-weight: 600; }

@@ -15,7 +15,7 @@ export function generateStaticParams() {
   return entries.map((e) => ({ code: e.code.toLowerCase() }));
 }
 
-export async function generateMetadata({ params }: PageProps<"/state/[code]">): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps<"/usa/state/[code]">): Promise<Metadata> {
   const { code } = await params;
   const s = get2026(code);
   if (!s) return {};
@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: PageProps<"/state/[code]">): 
   };
 }
 
-export default async function StatePage({ params }: PageProps<"/state/[code]">) {
+export default async function StatePage({ params }: PageProps<"/usa/state/[code]">) {
   const { code } = await params;
   const s = get2026(code);
   const o = get2024(code);
@@ -40,7 +40,7 @@ export default async function StatePage({ params }: PageProps<"/state/[code]">) 
 
   return (
     <div className="wrap">
-      <p className={styles.back}><Link href="/table">← {STATE.back}</Link></p>
+      <p className={styles.back}><Link href="/usa/table">← {STATE.back}</Link></p>
       <header className={styles.head}>
         <div className={styles.flagBox}>
           <Flag code={s.code} large className={styles.flag} label={`Flag of ${s.name}`} />
@@ -147,7 +147,7 @@ export default async function StatePage({ params }: PageProps<"/state/[code]">) 
       </section>
 
       <p className={styles.links}>
-        <Link className="link" href={`/compare?s=${s.code.toLowerCase()}`}>{STATE.compareWith(s.name)}</Link>
+        <Link className="link" href={`/usa/compare?s=${s.code.toLowerCase()}`}>{STATE.compareWith(s.name)}</Link>
         <span className="blank">{STATE.flagCredit}</span>
       </p>
     </div>

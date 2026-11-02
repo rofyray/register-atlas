@@ -24,6 +24,7 @@ export const NAV = {
   skip: "Skip to content",
   editions: { "2026": "2026 midterms", "2024": "2024 archive" },
   editionLabel: "Edition",
+  countryLabel: "Country",
 };
 
 export const CLOCK = {
@@ -339,7 +340,7 @@ export const UPDATES = {
 export const ERRORS = {
   notFoundTitle: "Nothing here",
   notFound: "There is no page at this address.",
-  home: "Go to the board",
+  home: "Choose a country",
   state404: "There is no state with that abbreviation.",
   loadTitle: "The counts didn't load",
   load: "Check your connection and try again.",

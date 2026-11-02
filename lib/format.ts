@@ -75,7 +75,7 @@ export function headline(c: Counts): [Metric, number | null] {
 
 export const flagThumb = (code: string) => `/flags/thumb/${code}.webp`;
 export const flagFull = (code: string) => `/flags/large/${code}.webp`;
-export const statePath = (code: string) => `/state/${code.toLowerCase()}`;
+export const statePath = (code: string) => `/usa/state/${code.toLowerCase()}`;
 
 export function csvEscape(v: unknown) {
   const s = v == null ? "" : String(v);
