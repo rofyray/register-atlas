@@ -221,5 +221,26 @@
     "date": "2026-11-01",
     "kind": "checked",
     "text": "Checked 49 states and D.C. 1 changed, 12 newly confirmed, 13 held for review."
+  },
+  {
+    "date": "2026-11-02",
+    "kind": "changed",
+    "code": "PA",
+    "metric": "total",
+    "from": 9052367,
+    "to": 9050559,
+    "text": "Pennsylvania updated to the Department of State weekly registration statistics as of November 2, 2026.",
+    "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/voting-and-election-statistics/currentvotestats.xlsx"
+  },
+  {
+    "date": "2026-11-02",
+    "kind": "held",
+    "code": "NJ",
+    "text": "New Jersey has a November 1 report whose county rows add up to 87 fewer voters than its printed total. Held for review."
+  },
+  {
+    "date": "2026-11-02",
+    "kind": "checked",
+    "text": "Checked 15 states. 1 changed, 1 held for review."
   }
 ]
