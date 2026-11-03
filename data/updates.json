@@ -242,5 +242,86 @@
     "date": "2026-11-02",
     "kind": "checked",
     "text": "Checked 15 states. 1 changed, 1 held for review."
+  },
+  {
+    "date": "2026-11-03",
+    "kind": "changed",
+    "code": "CO",
+    "metric": "total",
+    "from": 4598129,
+    "to": 4619533,
+    "text": "Colorado updated to the Secretary of State October statistics workbook, a snapshot as of November 1, 2026.",
+    "source": "https://www.sos.state.co.us/pubs/elections/VoterRegNumbers/2026/OctoberStatistics2026.xlsx"
+  },
+  {
+    "date": "2026-11-03",
+    "kind": "changed",
+    "code": "DE",
+    "metric": "total",
+    "from": 808344,
+    "to": 808060,
+    "text": "Delaware updated to the Department of Elections registration totals last updated November 1, 2026.",
+    "source": "https://elections.delaware.gov/voter/registrationtotals/pdfs/vrt_SD20261101.html"
+  },
+  {
+    "date": "2026-11-03",
+    "kind": "changed",
+    "code": "ID",
+    "metric": "total",
+    "from": 1038941,
+    "to": 1056803,
+    "text": "Idaho updated to the Secretary of State county totals for November 2026.",
+    "source": "https://archive.voteidaho.gov/data/voter-registrations/202611_CountyTotals.csv"
+  },
+  {
+    "date": "2026-11-03",
+    "kind": "changed",
+    "code": "MN",
+    "metric": "total",
+    "from": 3914816,
+    "to": 3927036,
+    "text": "Minnesota updated to the Secretary of State voter counts by county as of November 2, 2026.",
+    "source": "https://www.sos.mn.gov/election-administration-campaigns/data-maps/voter-registration-counts/"
+  },
+  {
+    "date": "2026-11-03",
+    "kind": "changed",
+    "code": "NE",
+    "metric": "total",
+    "from": 1260889,
+    "to": 1265022,
+    "text": "Nebraska updated to the Secretary of State count of voters eligible to vote, processed November 1, 2026.",
+    "source": "https://sos.nebraska.gov/sites/default/files/doc/elections/vrstats/2026VR/Statewide-November-2026.pdf"
+  },
+  {
+    "date": "2026-11-03",
+    "kind": "changed",
+    "code": "VA",
+    "metric": "total",
+    "from": 6467337,
+    "to": 6494236,
+    "text": "Virginia updated to the Department of Elections registrant counts by locality as of November 1, 2026.",
+    "source": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/pdf/Daily_Registrant_Count_By_Locality_2026_11_01_054130.pdf"
+  },
+  {
+    "date": "2026-11-03",
+    "kind": "changed",
+    "code": "WY",
+    "metric": "total",
+    "from": 279421,
+    "to": 280814,
+    "text": "Wyoming updated to the Secretary of State statewide summary dated November 1, 2026.",
+    "source": "https://sos.wyo.gov/Elections/Docs/VRStats/2026/26NovVR_Stats.pdf"
+  },
+  {
+    "date": "2026-11-03",
+    "kind": "held",
+    "code": "UT",
+    "text": "Utah posted November 2 figures whose active and inactive counts add up to one more than the printed total. Held for review."
+  },
+  {
+    "date": "2026-11-03",
+    "kind": "checked",
+    "text": "Checked 20 states and D.C. 7 changed, 1 held for review."
   }
 ]
