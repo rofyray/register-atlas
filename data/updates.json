@@ -323,5 +323,32 @@
     "date": "2026-11-03",
     "kind": "checked",
     "text": "Checked 20 states and D.C. 7 changed, 1 held for review."
+  },
+  {
+    "date": "2026-11-04",
+    "kind": "changed",
+    "code": "OR",
+    "metric": "total",
+    "from": 3103265,
+    "to": 3112307,
+    "text": "Oregon updated to the Secretary of State November 2026 registration report, prepared November 3, 2026.",
+    "source": "https://sos.oregon.gov/elections/Documents/Registration/2026-November.pdf"
+  },
+  {
+    "date": "2026-11-04",
+    "kind": "held",
+    "code": "NV",
+    "text": "Nevada's November statistics could not be read because the official site blocked automated access. Held for review."
+  },
+  {
+    "date": "2026-11-04",
+    "kind": "held",
+    "code": "IA",
+    "text": "Iowa posted November 1 registration totals that could not be downloaded for checking. Held for review."
+  },
+  {
+    "date": "2026-11-04",
+    "kind": "checked",
+    "text": "Checked 20 states and D.C. 1 changed, 2 held for review."
   }
 ]
