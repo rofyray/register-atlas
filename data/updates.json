@@ -350,5 +350,30 @@
     "date": "2026-11-04",
     "kind": "checked",
     "text": "Checked 20 states and D.C. 1 changed, 2 held for review."
+  },
+  {
+    "date": "2026-11-05",
+    "kind": "changed",
+    "code": "AL",
+    "metric": "total",
+    "from": 3840383,
+    "to": 3853181,
+    "text": "Alabama updated to the October 2026 worksheet of the Secretary of State registration workbook.",
+    "source": "https://www.sos.alabama.gov/sites/default/files/election-data/2026-11/ALVR-2026.xlsx"
+  },
+  {
+    "date": "2026-11-05",
+    "kind": "changed",
+    "code": "NY",
+    "metric": "total",
+    "from": 13408058,
+    "to": 13572803,
+    "text": "New York updated to the State Board of Elections enrollment by county as of November 1, 2026.",
+    "source": "https://elections.ny.gov/voters-registered-county-11012026"
+  },
+  {
+    "date": "2026-11-05",
+    "kind": "checked",
+    "text": "Checked 16 states and D.C. 2 changed, 0 held for review."
   }
 ]
