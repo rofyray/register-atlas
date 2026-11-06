@@ -375,5 +375,40 @@
     "date": "2026-11-05",
     "kind": "checked",
     "text": "Checked 16 states and D.C. 2 changed, 0 held for review."
+  },
+  {
+    "date": "2026-11-06",
+    "kind": "changed",
+    "code": "OK",
+    "metric": "total",
+    "from": 2446625,
+    "to": 2455735,
+    "text": "Oklahoma updated to the State Election Board current registration report by county dated November 1, 2026.",
+    "source": "https://oklahoma.gov/content/dam/ok/en/elections/voter-registration-statistics/2026-vr-statistics/2026-11-01-vrstats-county.pdf"
+  },
+  {
+    "date": "2026-11-06",
+    "kind": "changed",
+    "code": "KY",
+    "metric": "total",
+    "from": 3393480,
+    "to": 3393829,
+    "text": "Kentucky updated to the State Board of Elections county registration report for October 2026.",
+    "source": "https://elect.ky.gov/Resources/Documents/voterstatscounty-October%202026.pdf"
+  },
+  {
+    "date": "2026-11-06",
+    "kind": "changed",
+    "code": "NJ",
+    "metric": "total",
+    "from": 6725177,
+    "to": 6747375,
+    "text": "New Jersey updated to the Division of Elections statewide registration summary dated November 3, 2026, whose county rows add up to the statewide line.",
+    "source": "https://www.nj.gov/state/elections/assets/pdf/svrs-reports/2026/2026-1103-voter-registration-by-county.pdf"
+  },
+  {
+    "date": "2026-11-06",
+    "kind": "checked",
+    "text": "Checked 18 states. 3 changed, 0 held for review."
   }
 ]
